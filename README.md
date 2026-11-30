@@ -105,11 +105,6 @@ Real-time multi-user SPA with centralized authentication and containerized backe
 *Source walkthroughs and live demonstrations of private Ervice Oy systems are available during technical interviews.*
 
 <!-- AUTO-COLLAB:START -->
-### External Contributions
-
-| Repository          | PR                                                    | Scope                                                                                  | Merged     |
-| :------------------ | :---------------------------------------------------- | :------------------------------------------------------------------------------------- | :--------- |
-| `kolmssi/sidequest` | [#204](https://github.com/kolmssi/sidequest/pull/204) | security(web,shared): add COOP/CORP same-origin headers and NUL/encoded redirect tests | 2026-11-29 |
 <!-- AUTO-COLLAB:END -->
 
 ---
