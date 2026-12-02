@@ -18,10 +18,10 @@ A multi-tenant TypeScript monorepo built for festivals, live music venues, and c
 
 ## Monorepo Layout & Engineering Standards
 
-- **Backend (`apps/api`):** Fastify, tRPC, Zod, SSE live updates, Helmet, rate limiting, and Single-Port TLS Dual-Stack.
+- **Backend (`apps/api`):** Fastify, tRPC, Zod, SSE live updates, Helmet, rate limiting, and strict Host/URI hardening.
 - **Database (`packages/database`):** PostgreSQL + PostGIS + Drizzle ORM with deterministic SQL migrations.
-- **Web & Mobile (`apps/web`, `apps/mobile`):** In-memory Brotli/Gzip + ETag SSR cache on web; Service Worker offline-first foldable PWA (split-view and tabletop posture) on mobile.
-- **Shared Core (`packages/shared`):** Pure TypeScript domain logic, validation schemas, and unit-tested security primitives.
+- **Web & Mobile (`apps/web`, `apps/mobile`):** In-memory Brotli/Gzip + ETag SSR cache on web; Service Worker offline-first foldable PWA (split-view, tabletop posture, and dynamic event slug switching) on mobile.
+- **Shared Core (`packages/shared`):** Pure TypeScript domain logic, pilot feature flags, validation schemas, and unit-tested security primitives.
 - **Security Posture:** Fail-Closed Bearer authentication on all organizer/admin mutations, strict CORS allowlists, bounded request sizes, SSRF guards, and continuous automated test and audit verification.
 
 *Source walkthroughs and live demonstrations are available during technical interviews.*

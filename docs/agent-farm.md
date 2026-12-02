@@ -13,7 +13,7 @@ A zero-npm-dependency Node.js orchestration, guardrail, and telemetry platform r
 ## Key Engineering Capabilities
 
 - **Multi-Provider Quota Routing:** Coordinates models across multiple providers with automated cooldowns, failure-signature circuit breakers, and tiered Planner -> Coder -> Reviewer escalation.
-- **Zero-Token Deterministic Gates:** Runs before LLM review to reject no-op diffs, unused imports, unreferenced helper functions, secret leaks, symlink/path escapes, and repository language mismatches.
+- **Zero-Token Deterministic Gates:** Runs before LLM review to reject no-op diffs, unused imports, unreferenced helper functions, secret leaks, symlink/path escapes, documentation drift, and repository language mismatches.
 - **Local-First Collaborator Safety:** Respects each repository's own rules (`CLAUDE.md`, `.github/copilot-instructions.md`), opens isolated pull requests only, and keeps final merges strictly under human control.
 - **Operations & Observability:** Single-Port TLS web dashboard and mobile-ready Tmux web terminal, automated log/git hygiene, scheduled toolchain and dependency CVE checks, and manifest parity verification.
 
