@@ -1,8 +1,8 @@
-# Cross-Platform Shell & Security Environment (.dotfiles) — Overview
+# Cross-Platform Shell & Security Environment (.dotfiles), Overview
 
-*Private repository — Ervice Oy (Helsinki, Finland)* · [Back to Profile](../README.md)
+*Private repository, Ervice Oy (Helsinki, Finland)* · [Back to Profile](../README.md)
 
-A unified, test-verified shell, terminal, and security toolkit built for consistent feature parity across **Bash**, **Zsh**, and **Fish** on Linux, macOS, and Termux — including non-root environments.
+A unified, test-verified shell, terminal, and security toolkit built for consistent feature parity across **Bash**, **Zsh**, and **Fish** on Linux, macOS, and Termux, including non-root environments.
 
 ## Core Design
 
