@@ -107,9 +107,10 @@ Real-time multi-user SPA with centralized authentication and containerized backe
 <!-- AUTO-COLLAB:START -->
 ### External Contributions
 
-| Repository      | PR                                              | Scope                                                                                             | Merged     |
-| :-------------- | :---------------------------------------------- | :------------------------------------------------------------------------------------------------ | :--------- |
-| `kolmssi/seppo` | [#17](https://github.com/kolmssi/seppo/pull/17) | security: add OWASP headers, upload payload checks, login rate-limit and Docker loopback bindings | 2026-12-01 |
+| Repository          | PR                                                    | Scope                                                                                             | Merged     |
+| :------------------ | :---------------------------------------------------- | :------------------------------------------------------------------------------------------------ | :--------- |
+| `kolmssi/seppo`     | [#17](https://github.com/kolmssi/seppo/pull/17)       | security: add OWASP headers, upload payload checks, login rate-limit and Docker loopback bindings | 2026-12-01 |
+| `kolmssi/sidequest` | [#204](https://github.com/kolmssi/sidequest/pull/204) | security(web,shared): add COOP/CORP same-origin headers and NUL/encoded redirect tests            | 2026-11-29 |
 <!-- AUTO-COLLAB:END -->
 
 ---
